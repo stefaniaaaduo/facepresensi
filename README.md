@@ -15,7 +15,7 @@ Mahasiswa melakukan presensi dengan kamera (laptop/ponsel) setelah memasukkan **
 | No | Nama | NIM | Tanggung jawab utama |
 |----|------|-----|----------------------|
 | 1 | Gita | ISI NIM | Dasar proyek & basis data, autentikasi & role (F01), master data & impor (F02), dashboard & peringatan (F09, F10), README, **P5 mode PWA**, deploy |
-| 2 | Debora | ISI NIM | Pendaftaran & persetujuan wajah (F03), presensi kamera + pencocokan di server (F05), log percobaan (F12), riwayat, **P1 liveness detection** |
+| 2 | Debora | 2405112077 | Pendaftaran & persetujuan wajah (F03), presensi kamera + pencocokan di server (F05), log percobaan (F12), riwayat, **P1 liveness detection** |
 | 3 | Syauqi | ISI NIM | Sesi & kode dinamis (F04), koreksi status (F06), izin/sakit (F07), rekap & laporan + ekspor (F08, F11) |
 
 > Tiap anggota melengkapi NIM-nya sendiri lewat commit.
