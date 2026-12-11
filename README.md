@@ -16,7 +16,7 @@ Mahasiswa melakukan presensi dengan kamera (laptop/ponsel) setelah memasukkan **
 |----|------|-----|----------------------|
 | 1 | Gita | 2405112131 | Dasar proyek & basis data, autentikasi & role (F01), master data & impor (F02), dashboard & peringatan (F09, F10), README, **P5 mode PWA**, deploy |
 | 2 | Debora | 2405112077 | Pendaftaran & persetujuan wajah (F03), presensi kamera + pencocokan di server (F05), log percobaan (F12), riwayat, **P1 liveness detection** |
-| 3 | Syauqi | ISI NIM | Sesi & kode dinamis (F04), koreksi status (F06), izin/sakit (F07), rekap & laporan + ekspor (F08, F11) |
+| 3 | Syauqi | 2405112137 | Sesi & kode dinamis (F04), koreksi status (F06), izin/sakit (F07), rekap & laporan + ekspor (F08, F11) |
 
 > Tiap anggota melengkapi NIM-nya sendiri lewat commit.
 
