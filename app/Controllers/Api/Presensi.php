@@ -99,6 +99,13 @@ class Presensi extends BaseController
             return $this->json(['ok' => false, 'pesan' => 'Pastikan hanya ada tepat satu wajah di kamera.'], 422);
         }
 
+        // ---- P1: liveness (kedip/toleh) wajib sebelum descriptor diterima
+        if (empty($input['liveness']['lolos'])) {
+            $catat('wajah_tidak_valid');
+
+            return $this->json(['ok' => false, 'pesan' => 'Buktikan wajah asli dulu: kedipkan mata atau tolehkan kepala sedikit, lalu coba lagi.'], 422);
+        }
+
         $acuan = (new DataWajah($this->db))->descriptorDisetujui($mid);
         if (empty($acuan)) {
             return $this->json(['ok' => false, 'pesan' => 'Wajah Anda belum terdaftar atau belum disetujui admin.'], 403);

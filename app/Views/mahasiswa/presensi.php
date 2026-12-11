@@ -62,7 +62,8 @@ $siap    = $consent === 'setuju' && $punyaWajah;
                     <button class="btn btn-outline-primary" id="btnKamera" type="button"><i class="bi bi-power"></i> Nyalakan kamera</button>
                     <button class="btn btn-success btn-lg" id="btnPresensi" type="button" disabled><i class="bi bi-person-check"></i> Verifikasi &amp; presensi</button>
                 </div>
-                <p class="small text-muted text-center mt-2 mb-0">Wajah di dalam oval, cukup cahaya, hanya Anda di kamera.</p>
+                <p class="small text-muted text-center mt-2 mb-0">Wajah di dalam oval, cukup cahaya, hanya Anda di kamera.
+                    Sebelum verifikasi, <strong>kedipkan mata</strong> atau <strong>tolehkan kepala sedikit</strong> untuk membuktikan bukan foto.</p>
             </div>
         </div>
     </div>
@@ -81,13 +82,14 @@ $siap    = $consent === 'setuju' && $punyaWajah;
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const video = $('video'), overlay = $('overlay'), status = $('status'), panduan = $('panduan');
     let stream = null, berjalan = false, sibuk = false, sesiDipilih = null, terkunci = false;
+    const hidup = FaceKit.buatLiveness(); // P1: liveness detection (kedip / toleh)
 
     function hasil(html, jenis) {
         $('hasil').innerHTML = html ? `<div class="alert alert-${jenis}">${html}</div>` : '';
     }
 
     function aturTombol() {
-        $('btnPresensi').disabled = terkunci || !berjalan || sibuk || !sesiDipilih || $('kode').value.length !== 6;
+        $('btnPresensi').disabled = terkunci || !berjalan || sibuk || !sesiDipilih || $('kode').value.length !== 6 || !hidup.lolos();
     }
 
     // ---------- daftar sesi aktif (GET /api/sesi/aktif)
@@ -128,13 +130,23 @@ $siap    = $consent === 'setuju' && $punyaWajah;
         if (!berjalan) return;
         if (!sibuk) {
             try {
-                const { hasil: h } = await FaceKit.deteksi(video);
+                const h = await FaceKit.deteksiCepat(video);
                 FaceKit.gambar(overlay, video, h);
                 panduan.className = 'panduan ' + (h.length === 1 ? 'ok' : (h.length > 1 ? 'salah' : ''));
-                status.textContent = h.length === 1 ? 'Wajah terdeteksi' : (h.length === 0 ? 'Posisikan wajah di dalam oval' : 'Lebih dari satu wajah terdeteksi');
+                if (h.length === 1) {
+                    hidup.perbarui(h[0]);
+                    const cara = hidup.lolos();
+                    status.textContent = cara
+                        ? `Wajah asli terverifikasi (${cara}) ✓ — klik Verifikasi & presensi`
+                        : 'Kedipkan mata sekali, atau tolehkan kepala sedikit lalu kembali';
+                } else {
+                    hidup.reset();
+                    status.textContent = h.length === 0 ? 'Posisikan wajah di dalam oval' : 'Lebih dari satu wajah terdeteksi';
+                }
+                aturTombol();
             } catch (e) { status.textContent = e.message; }
         }
-        setTimeout(loop, 300);
+        setTimeout(loop, 100);
     }
 
     $('btnKamera').addEventListener('click', async () => {
@@ -171,6 +183,7 @@ $siap    = $consent === 'setuju' && $punyaWajah;
                     kode: $('kode').value,
                     jumlah_wajah: h.length,
                     descriptor: h.length === 1 ? FaceKit.keArray(h[0].descriptor) : null,
+                    liveness: { lolos: !!hidup.lolos(), cara: hidup.lolos() },
                 },
             });
             const total = Math.round(performance.now() - t0);
@@ -191,6 +204,7 @@ $siap    = $consent === 'setuju' && $punyaWajah;
         } catch (e) {
             hasil('Gagal terhubung ke server: ' + esc(e.message), 'danger');
         } finally {
+            hidup.reset(); // setiap percobaan harus membuktikan wajah asli lagi
             sibuk = false;
             aturTombol();
         }
