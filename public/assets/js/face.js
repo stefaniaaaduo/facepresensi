@@ -67,6 +67,56 @@ window.FaceKit = (function () {
         return { hasil, ms: Math.round(performance.now() - mulai) };
     }
 
+    /**
+     * Deteksi cepat tanpa descriptor (hanya kotak + 68 titik wajah).
+     * Dipakai di loop kamera dan untuk liveness, supaya ringan di ponsel.
+     */
+    async function deteksiCepat(video) {
+        const opsi = new faceapi.TinyFaceDetectorOptions({ inputSize: 224, scoreThreshold: 0.5 });
+        return faceapi.detectAllFaces(video, opsi).withFaceLandmarks();
+    }
+
+    // ------------------------------------------------------------------ P1: liveness detection
+    const jarak2 = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+
+    /** Eye Aspect Ratio: kecil saat mata tertutup. titik = 6 titik satu mata. */
+    function rasioMata(t) {
+        return (jarak2(t[1], t[5]) + jarak2(t[2], t[4])) / (2 * jarak2(t[0], t[3]));
+    }
+
+    /**
+     * Pelacak liveness: lolos jika terdeteksi KEDIP (mata tertutup lalu terbuka lagi)
+     * atau TOLEH (hidung bergeser ke kiri/kanan lalu kembali ke tengah).
+     * Foto/layar diam tidak bisa berkedip, sehingga presensi dengan foto ditolak.
+     */
+    function buatLiveness() {
+        let dasar = 0, tertutup = false, menoleh = false, lolos = null, waktuLolos = 0;
+        return {
+            perbarui(det) {
+                const lm = det.landmarks;
+                // --- kedip
+                const ear = (rasioMata(lm.getLeftEye()) + rasioMata(lm.getRightEye())) / 2;
+                if (!dasar) dasar = ear;
+                if (ear > dasar * 0.85) dasar = dasar * 0.9 + ear * 0.1; // perbarui patokan saat mata terbuka
+                if (dasar > 0.15 && ear < dasar * 0.72) tertutup = true;
+                else if (tertutup && ear > dasar * 0.88) { tertutup = false; this.tandai('kedip'); }
+                // --- toleh
+                const rahang = lm.getJawOutline(), hidung = lm.getNose()[3];
+                const posisi = (hidung.x - rahang[0].x) / (rahang[16].x - rahang[0].x);
+                if (Math.abs(posisi - 0.5) > 0.17) menoleh = true;
+                else if (menoleh && Math.abs(posisi - 0.5) < 0.08) { menoleh = false; this.tandai('toleh'); }
+                return { ear: Math.round(ear * 1000) / 1000, posisi: Math.round(posisi * 100) / 100 };
+            },
+            tandai(cara) { if (!lolos) { lolos = cara; waktuLolos = Date.now(); } },
+            /** Lolos berlaku 20 detik. */
+            lolos() {
+                if (lolos && Date.now() - waktuLolos > 20000) this.reset();
+                return lolos;
+            },
+            reset() { dasar = 0; tertutup = false; menoleh = false; lolos = null; waktuLolos = 0; },
+        };
+    }
+
     /** Gambar kotak wajah di atas video. */
     function gambar(canvas, video, hasil) {
         const ukuran = { width: video.videoWidth, height: video.videoHeight };
@@ -105,5 +155,5 @@ window.FaceKit = (function () {
         return Math.sqrt(s);
     }
 
-    return { muatModel, nyalakanKamera, matikanKamera, deteksi, gambar, fotoKecil, keArray, jarak };
+    return { muatModel, nyalakanKamera, matikanKamera, deteksi, deteksiCepat, buatLiveness, gambar, fotoKecil, keArray, jarak };
 })();
