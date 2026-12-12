@@ -1,6 +1,6 @@
 # FacePresensi
 
-Sistem presensi kuliah berbasis pengenalan wajah — Proyek Akhir Pemrograman Web, D3 Teknik Komputer, Politeknik Nusantara.
+Sistem presensi kuliah berbasis pengenalan wajah — Proyek Akhir Pemrograman Web, D3 Teknik Komputer, Politeknik Negeri Medan.
 
 Mahasiswa melakukan presensi dengan kamera (laptop/ponsel) setelah memasukkan **kode sesi 6 digit** yang tampil di layar dosen dan berganti setiap 60 detik. Wajah dideteksi di browser (face-api.js), lalu **descriptor 128 angka** dikirim ke server dan **dicocokkan di server** dengan wajah milik akun yang login (jarak Euclidean < 0,5).
 
