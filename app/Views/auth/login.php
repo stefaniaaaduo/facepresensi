@@ -17,7 +17,7 @@
                 <i class="bi bi-person-check-fill display-4"></i>
                 <h1 class="h3 fw-bold mt-2 mb-0">FacePresensi</h1>
                 <div class="opacity-75">Presensi kuliah dengan pengenalan wajah</div>
-                <div class="small opacity-75">Politeknik Nusantara</div>
+                <div class="small opacity-75">Politeknik Negeri Medan</div>
             </div>
             <div class="card border-0 shadow-lg">
                 <div class="card-body p-4">
