@@ -24,7 +24,7 @@
 
 <div class="kop">
     <h1>REKAP KEHADIRAN MAHASISWA</h1>
-    <div>Politeknik Nusantara · Periode <?= esc($periode) ?></div>
+    <div>Politeknik Negeri Medan · Periode <?= esc($periode) ?></div>
 </div>
 
 <table class="data">
