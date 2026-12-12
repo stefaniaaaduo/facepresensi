@@ -128,7 +128,7 @@ class Laporan extends BaseController
         $periode = ($f['dari'] ?: 'awal') . ' s.d. ' . ($f['sampai'] ?: 'sekarang');
 
         return Ekspor::excel($this->response, 'rekap-kehadiran-' . date('Ymd'), $baris, [
-            'Rekap Kehadiran Mahasiswa - Politeknik Nusantara',
+            'Rekap Kehadiran Mahasiswa - Politeknik Negeri Medan',
             'Periode: ' . $periode,
             'Dicetak: ' . tgl_indo(date('Y-m-d H:i:s')),
         ]);
