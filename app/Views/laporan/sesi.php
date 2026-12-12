@@ -23,7 +23,7 @@ $label = ['hadir' => 'Hadir', 'terlambat' => 'Terlambat', 'izin' => 'Izin', 'sak
 
 <div class="kop">
     <h1>REKAP PRESENSI PERTEMUAN KE-<?= (int) $sesi['pertemuan_ke'] ?></h1>
-    <div>Politeknik Nusantara</div>
+    <div>Politeknik Negeri Medan</div>
 </div>
 
 <table class="info">
