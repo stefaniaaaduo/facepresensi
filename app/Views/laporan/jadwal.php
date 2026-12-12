@@ -30,7 +30,7 @@ $kode = ['hadir' => 'H', 'terlambat' => 'T', 'izin' => 'I', 'sakit' => 'S', 'alp
 
 <div class="kop">
     <h1>DAFTAR HADIR MAHASISWA</h1>
-    <div>Politeknik Nusantara · <?= esc($jadwal['prodi']) ?></div>
+    <div>Politeknik Negeri Medan · <?= esc($jadwal['prodi']) ?></div>
 </div>
 
 <table class="info">
