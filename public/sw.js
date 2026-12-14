@@ -1,17 +1,17 @@
 /*
- * FacePresensi - Service Worker (P5: Mode PWA)
+ * WajahKu - Service Worker (P5: Mode PWA)
  * - Model face-api.js (~7 MB) dan pustaka dari CDN disimpan di cache setelah unduhan pertama,
  *   sehingga membuka kamera berikutnya jauh lebih cepat dan hemat kuota.
  * - File statis aplikasi (/assets/) memakai strategi stale-while-revalidate.
  * - Halaman & API TIDAK disimpan di cache (data presensi selalu dari server).
  */
-const VERSI = 'facepresensi-v1';
+const VERSI = 'wajahku-v2';
 const CDN = 'https://cdn.jsdelivr.net/';
 
 const HALAMAN_OFFLINE = `<!doctype html><html lang="id"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1"><title>Offline · FacePresensi</title>
-<style>body{font-family:system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;background:#f5f7fb;color:#222}
-div{text-align:center;padding:24px}h1{font-size:1.3rem}button{padding:10px 18px;border:0;border-radius:8px;background:#0d6efd;color:#fff;font-size:1rem}</style></head>
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>Offline · WajahKu</title>
+<style>body{font-family:system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;margin:0;background:#f1f7f6;color:#222}
+div{text-align:center;padding:24px}h1{font-size:1.3rem}button{padding:10px 18px;border:0;border-radius:8px;background:#0f766e;color:#fff;font-size:1rem}</style></head>
 <body><div><h1>Tidak ada koneksi internet</h1><p>Presensi membutuhkan koneksi ke server. Periksa jaringan lalu coba lagi.</p>
 <button onclick="location.reload()">Coba lagi</button></div></body></html>`;
 

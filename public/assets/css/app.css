@@ -1,6 +1,46 @@
-/* FacePresensi - gaya tambahan di atas Bootstrap 5 */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+/* WajahKu - tema teal di atas Bootstrap 5 */
+:root {
+    --bs-primary: #0f766e;
+    --bs-primary-rgb: 15, 118, 110;
+    --bs-link-color: #0f766e;
+    --bs-link-color-rgb: 15, 118, 110;
+    --bs-link-hover-color: #115e59;
+    --bs-link-hover-color-rgb: 17, 94, 89;
+    --bs-body-font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --bs-border-radius: .75rem;
+    --bs-body-bg: #f1f7f6;
+    --bs-tertiary-bg: #f1f7f6;
+    --bs-tertiary-bg-rgb: 241, 247, 246;
+}
+.btn-primary {
+    --bs-btn-bg: #0f766e; --bs-btn-border-color: #0f766e;
+    --bs-btn-hover-bg: #115e59; --bs-btn-hover-border-color: #115e59;
+    --bs-btn-active-bg: #134e4a; --bs-btn-active-border-color: #134e4a;
+    --bs-btn-disabled-bg: #0f766e; --bs-btn-disabled-border-color: #0f766e;
+    --bs-btn-focus-shadow-rgb: 15, 118, 110;
+}
+.btn-outline-primary {
+    --bs-btn-color: #0f766e; --bs-btn-border-color: #0f766e;
+    --bs-btn-hover-bg: #0f766e; --bs-btn-hover-border-color: #0f766e;
+    --bs-btn-active-bg: #115e59; --bs-btn-active-border-color: #115e59;
+}
+.form-control:focus, .form-select:focus {
+    border-color: #14b8a6;
+    box-shadow: 0 0 0 .25rem rgba(20, 184, 166, .25);
+}
+.navbar.bg-primary {
+    background: linear-gradient(90deg, #0f766e 0%, #134e4a 100%) !important;
+}
+.navbar .nav-link { border-radius: .6rem; padding: .45rem .8rem !important; margin: 0 .1rem; }
+.navbar .nav-link.active { background: rgba(255, 255, 255, .18); font-weight: 600; }
+.card { border: 0; border-radius: 1.1rem; box-shadow: 0 2px 14px rgba(15, 118, 110, .08); }
+.card-header { background: #fff; font-weight: 600; border-radius: 1.1rem 1.1rem 0 0 !important; }
+.btn { border-radius: .8rem; font-weight: 500; }
+.table > thead { background: #e6f2f1; }
+
 .login-bg {
-    background: linear-gradient(135deg, #0d6efd 0%, #4338ca 100%);
+    background: linear-gradient(135deg, #0f766e 0%, #134e4a 55%, #0c4a6e 100%);
 }
 .stat-card {
     border: 0;

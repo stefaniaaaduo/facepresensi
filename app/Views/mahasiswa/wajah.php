@@ -26,7 +26,7 @@ $punyaAktif = ! empty($disetujui) || ! empty($menunggu);
             <?php endif ?>
             <p>Data wajah termasuk <strong>data pribadi yang bersifat spesifik</strong> menurut UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi. Sebelum mendaftar, mohon baca ketentuan berikut:</p>
             <ul>
-                <li>Data wajah dipakai <strong>hanya</strong> untuk memverifikasi kehadiran kuliah di FacePresensi.</li>
+                <li>Data wajah dipakai <strong>hanya</strong> untuk memverifikasi kehadiran kuliah di WajahKu.</li>
                 <li>Yang disimpan permanen hanya <em>descriptor</em> wajah (128 angka), bukan foto. Foto sampel dihapus otomatis setelah diperiksa admin.</li>
                 <li>Data wajah hanya bisa diakses oleh Anda dan admin akademik.</li>
                 <li>Anda dapat menghapus data wajah kapan saja lewat tombol "Hapus data wajah saya".</li>

@@ -5,9 +5,9 @@
  */
 ?>
 <link rel="manifest" href="<?= base_url('manifest.json') ?>">
-<meta name="theme-color" content="#0d6efd">
+<meta name="theme-color" content="#0f766e">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="FacePresensi">
+<meta name="apple-mobile-web-app-title" content="WajahKu">
 <link rel="apple-touch-icon" href="<?= base_url('assets/icons/apple-touch-icon.png') ?>">
 <link rel="icon" type="image/png" sizes="192x192" href="<?= base_url('assets/icons/icon-192.png') ?>">
 <script>

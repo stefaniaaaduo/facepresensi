@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Login · FacePresensi</title>
+    <title>Login · WajahKu</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
     <link href="<?= base_url('assets/css/app.css') ?>" rel="stylesheet">
@@ -14,8 +14,8 @@
     <div class="row justify-content-center">
         <div class="col-11 col-sm-8 col-md-6 col-lg-4">
             <div class="text-center text-white mb-4">
-                <i class="bi bi-person-check-fill display-4"></i>
-                <h1 class="h3 fw-bold mt-2 mb-0">FacePresensi</h1>
+                <i class="bi bi-person-bounding-box display-4"></i>
+                <h1 class="h3 fw-bold mt-2 mb-0">WajahKu</h1>
                 <div class="opacity-75">Presensi kuliah dengan pengenalan wajah</div>
                 <div class="small opacity-75">Politeknik Negeri Medan</div>
             </div>
