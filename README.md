@@ -115,9 +115,9 @@ Semua password: **`password123`**
 | Peran | Username | Keterangan |
 |-------|----------|------------|
 | Admin akademik | `admin` | Master data, persetujuan wajah, laporan |
-| Kaprodi | `kaprodi.tk`, `kaprodi.mi` | Dashboard & laporan prodinya |
-| Dosen | `dosen1` … `dosen4` | `dosen1` mengampu Pemrograman Web TK-3A & TK-3B |
-| Mahasiswa | `2405112001` … `2405112020` (TK), `2405112021` … `2405112040` (MI) | NIM sebagai username |
+| Kaprodi | `kaprodi.ce`, `kaprodi.mi` | Dashboard & laporan prodinya |
+| Dosen | `dosen1` … `dosen4` | `dosen1` mengampu Pemrograman Web CE-3A & CE-3B |
+| Mahasiswa | `2405112001` … `2405112020` (CE), `2405112021` … `2405112040` (MI) | NIM sebagai username |
 
 > Data wajah contoh berisi angka acak (bukan wajah asli). Untuk mencoba presensi, login sebagai mahasiswa → **Data Wajah** → **Daftar ulang** dengan wajah sendiri → setujui sebagai admin.
 > Akun yang dibuat lewat Master Data/impor memakai password awal = NIM/NIDN.

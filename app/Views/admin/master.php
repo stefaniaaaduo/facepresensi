@@ -75,7 +75,7 @@ $nilai = static fn (string $k) => old($k, $edit[$k] ?? '');
             <div class="card shadow-sm mt-3">
                 <div class="card-header bg-white fw-semibold"><i class="bi bi-upload"></i> Impor mahasiswa (CSV/Excel)</div>
                 <div class="card-body">
-                    <p class="small text-muted mb-2">Kolom: <code>nim</code>, <code>nama</code>, <code>kelas</code> (nama kelas persis, mis. TK-3A).
+                    <p class="small text-muted mb-2">Kolom: <code>nim</code>, <code>nama</code>, <code>kelas</code> (nama kelas persis, mis. CE-3A).
                         Pemisah titik koma atau koma. <a href="<?= site_url('admin/master/mahasiswa/template') ?>">Unduh template</a>.</p>
                     <form method="post" action="<?= site_url('admin/master/mahasiswa/impor') ?>" enctype="multipart/form-data">
                         <?= csrf_field() ?>

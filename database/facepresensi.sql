@@ -10,7 +10,7 @@
 --
 --  Akun uji (semua password: password123)
 --    admin        -> Admin akademik
---    kaprodi.tk   -> Kaprodi D3 Teknik Komputer
+--    kaprodi.ce   -> Kaprodi D3 Teknik Komputer
 --    kaprodi.mi   -> Kaprodi D3 Manajemen Informatika
 --    dosen1..dosen4 -> Dosen
 --    NIM mahasiswa (mis. 2405112001) -> Mahasiswa
@@ -278,7 +278,7 @@ CREATE TABLE `log_koreksi` (
 
 INSERT INTO `users` (`id`, `username`, `password`, `role`, `aktif`, `created_at`, `updated_at`) VALUES
 (1, 'admin', '$2y$10$RVKuMIMdGlUVUzkwS02fROnQeUSrXG0pOBgNoF0WYfPl3QMFKkGju', 'admin', 1, '2026-08-25 09:00:00', '2026-08-25 09:00:00'),
-(2, 'kaprodi.tk', '$2y$10$RVKuMIMdGlUVUzkwS02fROnQeUSrXG0pOBgNoF0WYfPl3QMFKkGju', 'kaprodi', 1, '2026-08-25 09:00:00', '2026-08-25 09:00:00'),
+(2, 'kaprodi.ce', '$2y$10$RVKuMIMdGlUVUzkwS02fROnQeUSrXG0pOBgNoF0WYfPl3QMFKkGju', 'kaprodi', 1, '2026-08-25 09:00:00', '2026-08-25 09:00:00'),
 (3, 'kaprodi.mi', '$2y$10$RVKuMIMdGlUVUzkwS02fROnQeUSrXG0pOBgNoF0WYfPl3QMFKkGju', 'kaprodi', 1, '2026-08-25 09:00:00', '2026-08-25 09:00:00'),
 (4, 'dosen1', '$2y$10$RVKuMIMdGlUVUzkwS02fROnQeUSrXG0pOBgNoF0WYfPl3QMFKkGju', 'dosen', 1, '2026-08-25 09:00:00', '2026-08-25 09:00:00'),
 (5, 'dosen2', '$2y$10$RVKuMIMdGlUVUzkwS02fROnQeUSrXG0pOBgNoF0WYfPl3QMFKkGju', 'dosen', 1, '2026-08-25 09:00:00', '2026-08-25 09:00:00'),
@@ -326,12 +326,12 @@ INSERT INTO `users` (`id`, `username`, `password`, `role`, `aktif`, `created_at`
 (47, '2405112040', '$2y$10$RVKuMIMdGlUVUzkwS02fROnQeUSrXG0pOBgNoF0WYfPl3QMFKkGju', 'mahasiswa', 1, '2026-08-25 09:00:00', '2026-08-25 09:00:00');
 
 INSERT INTO `prodi` (`id`, `kode`, `nama`, `kaprodi_user_id`) VALUES
-(1, 'TK', 'D3 Teknik Komputer', 2),
+(1, 'CE', 'D3 Teknik Komputer', 2),
 (2, 'MI', 'D3 Manajemen Informatika', 3);
 
 INSERT INTO `kelas` (`id`, `prodi_id`, `nama`, `angkatan`) VALUES
-(1, 1, 'TK-3A', 2025),
-(2, 1, 'TK-3B', 2025),
+(1, 1, 'CE-3A', 2025),
+(2, 1, 'CE-3B', 2025),
 (3, 2, 'MI-3A', 2025),
 (4, 2, 'MI-3B', 2025);
 
