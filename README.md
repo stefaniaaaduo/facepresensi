@@ -117,7 +117,7 @@ Semua password: **`password123`**
 | Admin akademik | `admin` | Master data, persetujuan wajah, laporan |
 | Kaprodi | `kaprodi.tk`, `kaprodi.mi` | Dashboard & laporan prodinya |
 | Dosen | `dosen1` … `dosen4` | `dosen1` mengampu Pemrograman Web TK-3A & TK-3B |
-| Mahasiswa | `202531001` … `202531020` (TK), `202532001` … `202532020` (MI) | NIM sebagai username |
+| Mahasiswa | `2405112001` … `2405112020` (TK), `2405112021` … `2405112040` (MI) | NIM sebagai username |
 
 > Data wajah contoh berisi angka acak (bukan wajah asli). Untuk mencoba presensi, login sebagai mahasiswa → **Data Wajah** → **Daftar ulang** dengan wajah sendiri → setujui sebagai admin.
 > Akun yang dibuat lewat Master Data/impor memakai password awal = NIM/NIDN.
@@ -171,7 +171,7 @@ Status `terlambat` bila presensi lebih dari 15 menit setelah jam mulai.
 ```json
 {"ok": true, "status": "dibuka",
  "jumlah": {"hadir": 1, "terlambat": 0, "izin": 0, "sakit": 0, "alpa": 0, "belum": 19},
- "data": [{"mahasiswa_id": 1, "nim": "202531001", "nama": "Adi Saputra", "status": "hadir", "waktu": "00:13:02", "jarak": 0.2183}]}
+ "data": [{"mahasiswa_id": 1, "nim": "2405112001", "nama": "Andi Pratama", "status": "hadir", "waktu": "00:13:02", "jarak": 0.2183}]}
 ```
 
 ---

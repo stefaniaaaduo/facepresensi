@@ -49,7 +49,7 @@
                 </div>
             </div>
             <p class="text-center text-white-50 small mt-3">
-                Akun uji: admin, kaprodi.tk, dosen1, 202531001 · password: password123
+                Akun uji: admin, kaprodi.tk, dosen1, 2405112001 · password: password123
             </p>
         </div>
     </div>

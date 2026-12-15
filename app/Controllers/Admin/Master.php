@@ -256,7 +256,7 @@ class Master extends BaseController
     // ------------------------------------------------------------------ impor mahasiswa (CSV / Excel)
     public function template()
     {
-        $isi = "\xEF\xBB\xBFnim;nama;kelas\n202531021;Contoh Mahasiswa Satu;TK-3A\n202532021;Contoh Mahasiswa Dua;MI-3B\n";
+        $isi = "\xEF\xBB\xBFnim;nama;kelas\n2405112041;Contoh Mahasiswa Satu;TK-3A\n2405112042;Contoh Mahasiswa Dua;MI-3B\n";
 
         return $this->response
             ->setHeader('Content-Type', 'text/csv; charset=UTF-8')
