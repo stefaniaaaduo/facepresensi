@@ -5,7 +5,7 @@
         <?php if (empty($grafik['label'])): ?>
             <p class="text-muted mb-0">Belum ada data presensi.</p>
         <?php else: ?>
-            <div style="position: relative; height: 260px">
+            <div style="position: relative; height: 220px">
                 <canvas id="grafikMingguan"
                         data-label='<?= esc(json_encode($grafik['label']), 'attr') ?>'
                         data-persen='<?= esc(json_encode($grafik['persen']), 'attr') ?>'></canvas>
