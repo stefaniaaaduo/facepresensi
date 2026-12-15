@@ -34,7 +34,10 @@
                         </div>
                         <div class="mb-4">
                             <label for="password" class="form-label">Password</label>
-                            <div class="input-group">
+                            <div class="text-center mt-3">
+                <button type="button" class="btn btn-light btn-sm btn-pasang d-none"><i class="bi bi-download"></i> Pasang aplikasi di perangkat ini</button>
+            </div>
+            <div class="input-group">
                                 <span class="input-group-text"><i class="bi bi-lock"></i></span>
                                 <input type="password" class="form-control" id="password" name="password" maxlength="100" required>
                             </div>
@@ -45,9 +48,9 @@
                     </form>
                 </div>
             </div>
-            <div class="text-center mt-3">
-                <button type="button" class="btn btn-light btn-sm btn-pasang d-none"><i class="bi bi-download"></i> Pasang aplikasi di perangkat ini</button>
-            </div>
+            <p class="text-center text-white-50 small mt-3">
+                Akun uji: admin, kaprodi.tk, dosen1, 2405112001 · password: password123
+            </p>
         </div>
     </div>
 </div>
