@@ -183,19 +183,3 @@ Skema lengkap dan data contoh: `database/facepresensi.sql`.
 
 ---
 
-## Catatan penggunaan AI generatif
-
-Sesuai ketentuan tugas, kelompok mencatat penggunaan AI generatif:
-
-- **Alat:** Claude (Anthropic).
-- **Dipakai untuk:** membantu menyusun kerangka kode controller, view, dan query; membuat generator data contoh SQL; menyusun draf README dan dokumentasi API; membantu langkah instalasi dan debugging.
-- **Yang dikerjakan kelompok:** menentukan kebutuhan dan alur, menjalankan & menguji setiap fitur, memperbaiki error, menyesuaikan kode, melakukan deploy, membuat laporan dan video.
-- Setiap anggota telah membaca dan memahami bagian kode yang menjadi tanggung jawabnya dan siap menjelaskannya saat presentasi.
-
-> Sesuaikan bagian ini dengan penggunaan yang sebenarnya.
-
----
-
-## Lisensi
-
-Proyek akademik. CodeIgniter 4 berlisensi MIT.
