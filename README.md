@@ -18,7 +18,6 @@ Mahasiswa melakukan presensi dengan kamera (laptop/ponsel) setelah memasukkan **
 | 2 | Debora | 2405112077 | Pendaftaran & persetujuan wajah (F03), presensi kamera + pencocokan di server (F05), log percobaan (F12), riwayat, **P1 liveness detection** |
 | 3 | Syauqi | 2405112137 | Sesi & kode dinamis (F04), koreksi status (F06), izin/sakit (F07), rekap & laporan + ekspor (F08, F11) |
 
-> Tiap anggota melengkapi NIM-nya sendiri lewat commit.
 
 ---
 
