@@ -1,12 +1,12 @@
 # FacePresensi
 
-Sistem presensi kuliah berbasis pengenalan wajah — Proyek Akhir Pemrograman Web, D3 Teknik Komputer, Politeknik Negeri Medan.
+Sistem presensi kuliah berbasis pengenalan wajah — Proyek Akhir Praktik Pemrograman Web dan Mobile.
 
 Mahasiswa melakukan presensi dengan kamera (laptop/ponsel) setelah memasukkan **kode sesi 6 digit** yang tampil di layar dosen dan berganti setiap 60 detik. Wajah dideteksi di browser (face-api.js), lalu **descriptor 128 angka** dikirim ke server dan **dicocokkan di server** dengan wajah milik akun yang login (jarak Euclidean < 0,5).
 
 - **URL publik (HTTPS):** `https://ISI-URL-DEPLOY-DI-SINI`
 - **Repositori:** `https://github.com/ISI-USERNAME/facepresensi`
-- **Video demo:** `https://ISI-LINK-VIDEO`
+- **Video demo:** `https://youtu.be/qPA4xjYvcYY?si=lpi1mHgStw_6phGw`
 
 ---
 
@@ -14,7 +14,7 @@ Mahasiswa melakukan presensi dengan kamera (laptop/ponsel) setelah memasukkan **
 
 | No | Nama | NIM | Tanggung jawab utama |
 |----|------|-----|----------------------|
-| 1 | Gita | 2405112131 | Dasar proyek & basis data, autentikasi & role (F01), master data & impor (F02), dashboard & peringatan (F09, F10), README, **P5 mode PWA**, deploy |
+| 1 | Gita | 2405112113 | Dasar proyek & basis data, autentikasi & role (F01), master data & impor (F02), dashboard & peringatan (F09, F10), README, **P5 mode PWA**, deploy |
 | 2 | Debora | 2405112077 | Pendaftaran & persetujuan wajah (F03), presensi kamera + pencocokan di server (F05), log percobaan (F12), riwayat, **P1 liveness detection** |
 | 3 | Syauqi | 2405112137 | Sesi & kode dinamis (F04), koreksi status (F06), izin/sakit (F07), rekap & laporan + ekspor (F08, F11) |
 
